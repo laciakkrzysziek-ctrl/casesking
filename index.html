@@ -1,1 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CASESKING</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101014;color:white;font-family:Arial,sans-serif;text-align:center}
+header{padding:25px;background:#19191f;border-bottom:2px solid #d5a52b}
+h1{color:#f5bd35;font-size:38px;margin:0}
+main{padding:35px 15px}
+h2{color:#f5bd35}
+.cases{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin:30px auto}
+.case{background:#202027;border:1px solid #d5a52b;border-radius:15px;padding:22px;width:220px}
+.case img{width:100%;height:130px;object-fit:contain}
+button{background:#e5ad27;color:#171717;border:0;border-radius:8px;padding:13px 22px;font-weight:bold;cursor:pointer}
+button:hover{background:#ffd45b}
+#result{margin:25px;font-size:21px;color:#f5bd35}
+footer{padding:25px;color:#888}
+</style>
+</head>
+<body>
+<header><h1>👑 CASESKING</h1><p>OTWÓRZ SWOJĄ SKRZYNKĘ!</p></header>
+<main>
+<h2>WYBIERZ SKRZYNKĘ</h2>
+<p>Wersja demonstracyjna – bez prawdziwych płatności.</p>
+<div class="cases">
+<div class="case">
+<img src="https://placehold.co/220x130/252530/ffcc44?text=GOLD+CASE">
+<h3>GOLD CASE</h3>
+<p>Darmowa skrzynka</p>
+<button onclick="openCase('Gold')">OTWÓRZ</button>
+</div>
+<div class="case">
+<img src="https://placehold.co/220x130/252530/ffcc44?text=DRAGON+CASE">
+<h3>DRAGON CASE</h3>
+<p>Darmowa skrzynka</p>
+<button onclick="openCase('Dragon')">OTWÓRZ</button>
+</div>
+<div class="case">
+<img src="https://placehold.co/220x130/252530/ffcc44?text=KING+CASE">
+<h3>KING CASE</h3>
+<p>Darmowa skrzynka</p>
+<button onclick="openCase('King')">OTWÓRZ</button>
+</div>
+</div>
+<div id="result">Powodzenia!</div>
+</main>
+<footer>CASESKING © 2026 | Projekt demonstracyjny</footer>
+<script>
+function openCase(name){
+const skins=["AK-47 Redline","AWP Asiimov","M4A4 Dragon King","USP-S Cortex","Glock-18 Water Elemental"];
+const skin=skins[Math.floor(Math.random()*skins.length)];
+document.getElementById("result").textContent="🎉 "+name+" CASE: "+skin;
+}
+</script>
+</body>
 </html>
