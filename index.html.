@@ -1,1 +1,84 @@
 
+!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CASESKING | CS2 Cases</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101014;color:white;font-family:Arial,sans-serif}
+header{background:#19191f;padding:20px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #383027}
+.logo{font-size:27px;font-weight:900;color:#e8b94e}
+nav a{color:#ddd;text-decoration:none;margin:0 12px}
+button{background:#e8b94e;color:#17130a;border:0;padding:12px 20px;border-radius:7px;font-weight:bold;cursor:pointer}
+.hero{text-align:center;padding:65px 20px;background:radial-gradient(ellipse,#44351c,#101014 70%)}
+h1{font-size:48px;margin:10px;color:#f1c45d}
+.hero p{color:#bbb}
+h2{text-align:center;color:#e8b94e;margin-top:45px}
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;padding:25px 6%}
+.case{background:#1d1d24;border:1px solid #39332a;border-radius:12px;text-align:center;padding:20px}
+.case img{width:100%;height:130px;object-fit:contain}
+.case h3{color:#f1c45d}
+.price{color:#aaa;margin:15px}
+#result{color:#f1c45d;text-align:center;font-size:23px;margin:25px}
+footer{text-align:center;color:#777;padding:35px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">👑 CASESKING</div>
+<nav>
+<a href="#">Strona główna</a>
+<a href="#cases">Skrzynki</a>
+<a href="#info">Informacje</a>
+</nav>
+<button onclick="alert('To wersja demonstracyjna!')">MOJE KONTO</button>
+</header>
+
+<section class="hero">
+<h1>CASESKING</h1>
+<p>ODKRYWAJ SKRZYNKI I POZNAWAJ ŚWIAT SKINÓW CS2</p>
+<button onclick="document.getElementById('cases').scrollIntoView({behavior:'smooth'})">OTWÓRZ SKRZYNKI</button>
+</section>
+
+<h2 id="cases">👑 NASZE SKRZYNKI</h2>
+<div class="cases">
+<div class="case">
+<img src="https://placehold.co/300x160/252525/e8b94e?text=GOLD+CASE" alt="Gold Case">
+<h3>GOLD CASE</h3>
+<div class="price">10 zł (demo)</div>
+<button onclick="openCase('GOLD CASE')">OTWÓRZ</button>
+</div>
+<div class="case">
+<img src="https://placehold.co/300x160/252525/e8b94e?text=DRAGON+CASE" alt="Dragon Case">
+<h3>DRAGON CASE</h3>
+<div class="price">25 zł (demo)</div>
+<button onclick="openCase('DRAGON CASE')">OTWÓRZ</button>
+</div>
+<div class="case">
+<img src="https://placehold.co/300x160/252525/e8b94e?text=KING+CASE" alt="King Case">
+<h3>KING CASE</h3>
+<div class="price">50 zł (demo)</div>
+<button onclick="openCase('KING CASE')">OTWÓRZ</button>
+</div>
+</div>
+<div id="result">Wybierz swoją skrzynkę!</div>
+
+<section id="info" class="hero">
+<h2>WITAJ W CASESKING</h2>
+<p>To demonstracyjny projekt strony CS2.</p>
+<p>Brak prawdziwych płatności i wypłat.</p>
+</section>
+<footer>© 2026 CASESKING | DEMO</footer>
+
+<script>
+function openCase(name){
+const skins=['AK-47 | Redline','AWP | Asiimov','M4A4 | Emperor','Glock-18 | Fade','Karambit | Doppler'];
+const skin=skins[Math.floor(Math.random()*skins.length)];
+document.getElementById('result').innerText=
+'👑 '+name+' — Wylosowano: '+skin;
+}
+</script>
+</body>
+</html>
